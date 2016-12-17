@@ -2,14 +2,14 @@
 
 *Execute a command and display the output*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 | exec | string | Command to execute | `''` |
 | class | string | The class to use | `'system'` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -17,15 +17,15 @@
 
 ## diskfree
 
-*Show disk free space*
+*Display the amount of free disk space for the current path*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 | si | boolean | Use SI magnitudes (MiB,KiB etc) | `true` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -33,16 +33,16 @@
 
 ## git
 
-*Git VCS status*
+*Show status from git repositories*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 | tag | boolean | Show tag | `false` |
 | status | boolean | Show branch and status | `true` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -56,15 +56,15 @@
 
 ## hostname
 
-*Hostname*
+*Show the hostname of the system*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 | class | string | The class to use | `'system'` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -72,15 +72,15 @@
 
 ## ip
 
-*Show the IP of a network device*
+*Show the IP of a networking device*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 | interface | string | The interface to dispaly | `'eth0'` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -90,12 +90,12 @@
 
 *Display system load average*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -106,13 +106,13 @@
 
 *Show the current working directory*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 | length | int | If greater than 0, max length of displayed path | `0` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -120,14 +120,14 @@
 
 ## status
 
-*Command status and root indicator*
+*Last command status and uid/root indicator*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -135,16 +135,16 @@
 
 ## text
 
-*Show a text*
+*Show a static text*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 | text | string | The text to dispaly | `'Text'` |
 | class | string | The class to use | `'info'` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -152,9 +152,9 @@
 
 ## thermal
 
-*Show thermal zone info*
+*Show thermal zone (cpu/gpu/chassis temperature) info from sysfs*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
@@ -162,7 +162,7 @@
 | format | string | Format | `'%.1fºc'` |
 | class | string | The class to use | `'system'` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -171,17 +171,17 @@
 
 ## time
 
-*Show the current time and/or date*
+*Show the current time and/or date, and optionally an analog clock*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 | format | string | The time format | `'H:i'` |
 | class | string | The class to use | `'info'` |
-| analog | boolean | Show an analog watch | `false` |
+| analog | boolean | Show an analog clock | `false` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -189,15 +189,15 @@
 
 ## tux
 
-*Show a tux*
+*Add a cute penguin to your prompt*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 | class | string | The class to use | `'tux'` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
@@ -206,15 +206,15 @@
 
 ## username
 
-*Username*
+*The currently logged in/active username*
 
-### Options
+**Options**
 
 | Option | Type | Description | Default |
 | ------ |:----:| ----------- | ------- |
 | class | string | The class to use | `'user'` |
 
-### Icons
+**Icons**
 
 | Name | Icon |
 | ---- |:----:|
