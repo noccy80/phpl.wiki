@@ -201,7 +201,7 @@
 
 | Name | Icon |
 | ---- |:----:|
-| tux | 🐧 |
+| tux.icon | 🐧 |
 
 
 ## username
@@ -218,5 +218,6 @@
 
 | Name | Icon |
 | ---- |:----:|
+| username.icon |  |
 
 
