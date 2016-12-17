@@ -1,0 +1,222 @@
+## command
+
+*Execute a command and display the output*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| exec | string | Command to execute | `''` |
+| class | string | The class to use | `'system'` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+
+
+## diskfree
+
+*Show disk free space*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| si | boolean | Use SI magnitudes (MiB,KiB etc) | `true` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+
+
+## git
+
+*Git VCS status*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| tag | boolean | Show tag | `false` |
+| status | boolean | Show branch and status | `true` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+| git.branch |   |
+| git.is_changed |   |
+| git.is_current |  |
+| git.need_push |  |
+| git.need_pull |  |
+| git.tag |   |
+
+
+## hostname
+
+*Hostname*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| class | string | The class to use | `'system'` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+
+
+## ip
+
+*Show the IP of a network device*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| interface | string | The interface to dispaly | `'eth0'` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+
+
+## loadavg
+
+*Display system load average*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+| loadavg.icon |   |
+
+
+## path
+
+*Show the current working directory*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| length | int | If greater than 0, max length of displayed path | `0` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+
+
+## status
+
+*Command status and root indicator*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+
+
+## text
+
+*Show a text*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| text | string | The text to dispaly | `'Text'` |
+| class | string | The class to use | `'info'` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+
+
+## thermal
+
+*Show thermal zone info*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| zone | string | Thermal zone (from /sys/class/thermal) | `'thermal_zone0'` |
+| format | string | Format | `'%.1fºc'` |
+| class | string | The class to use | `'system'` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+| thermal.icon |  |
+
+
+## time
+
+*Show the current time and/or date*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| format | string | The time format | `'H:i'` |
+| class | string | The class to use | `'info'` |
+| analog | boolean | Show an analog watch | `false` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+
+
+## tux
+
+*Show a tux*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| class | string | The class to use | `'tux'` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+| tux | 🐧 |
+
+
+## username
+
+*Username*
+
+### Options
+
+| Option | Type | Description | Default |
+| ------ |:----:| ----------- | ------- |
+| class | string | The class to use | `'user'` |
+
+### Icons
+
+| Name | Icon |
+| ---- |:----:|
+
+
