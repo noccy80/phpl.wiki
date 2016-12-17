@@ -1,6 +1,3 @@
-Module HowTo
-============
-
 Modules are registered with a call to the `module()` function. The signature is:
 
     module( name, info, [tags] )
