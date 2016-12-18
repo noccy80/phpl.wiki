@@ -8,7 +8,7 @@
 | ------ |:----:| ----------- | ------- |
 | exec | string | Command to execute | `''` |
 | class | string | The class to use | `'system'` |
-| icon | string | Custom icon to be put in front of the output | `''` |
+| icon | string | Name of custom icon to be put in front of the output | `''` |
 
 **Icons**
 
@@ -144,7 +144,7 @@
 | ------ |:----:| ----------- | ------- |
 | text | string | The text to dispaly | `'Text'` |
 | class | string | The class to use | `'info'` |
-| icon | string | Custom icon to be put in front of the output | `''` |
+| icon | string | Name of custom icon to be put in front of the output | `''` |
 
 **Icons**
 
